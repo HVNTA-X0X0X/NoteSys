@@ -1,0 +1,8 @@
+[package]
+name = "notesys-renderer"
+version = "3.7.0-rc.15"
+rust-version = "1.88"
+edition = "2024"
+description = "GUI-independent tile cache, dirty-region tracker, display list, and frame scheduler for NoteSys WGPU/Iced rendering"
+
+[dependencies]
