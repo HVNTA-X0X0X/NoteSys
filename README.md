@@ -85,14 +85,6 @@ UI/motion rules: see `docs/MOTION.md`. The canvas is split into `src/ui/canvas/`
 - `src/engine/` — `smoothing.rs` (EMA + Catmull-Rom + ribbon tessellation), `spatial.rs` (Quadtree culling), `eraser.rs` (precision segment-splitting / whole-stroke / highlighter-only), `gestures.rs` (hold-to-snap shapes, scribble-to-erase, circle-to-lasso), `lasso.rs`, `pdf_io.rs` (PDF import & Vector PDF Bezier curve export), `audio.rs` (WASAPI audio-synced ink), `intelligence.rs` (on-device math solver, Smart Ink clustering, mind maps, quiz/flashcard generator), `undo.rs`
 - `src/ui/` — `theme.rs`, `icons.rs`, `state.rs`, `library_view.rs`, `toolbar_view.rs`, `sidebar_view.rs`, `canvas_view.rs`, `study_view.rs`
 
-## Credits
-
-- `src/engine/fuzzy.rs` and the straight-line fit in `src/engine/gestures.rs` are ports of algorithms from
-  [viveNotes](https://github.com/AquilaIgnis/viveNotes) (`FuzzyMatcher`, `StraightLineFit`), used with the
-  author's permission. viveNotes is under the Source First License 1.1; keep this notice and respect its terms.
-- `src/engine/math.rs`, the dark-paper ink adaptation (`RgbaColor::adapt_for_dark`), the SVG exporter idea
-  (`src/engine/svg_io.rs`), library backup and the rectangle-lasso / strike-through / Konami features come from
-  the nebo-rs project (MIT licence) and were adapted to NoteSys.
 
 ## Pencil engine (`src/engine/graphite.rs`)
 
@@ -146,12 +138,3 @@ All text recognition (`apex-ocr-core`), speech synthesis (`engine::tts`), math s
 * `crates/notesys-setup` — Windows installer/uninstaller stub (`NoteSys-Setup.exe`).
 * `crates/notesys-pack` — packs the compressed `notesys.exe` payload onto the setup executable (`notesys-pack.exe`).
 
-## Skykeep local library
-
-In Knowledge → Skykeep, **Open Skykeep library…** opens an existing Windows Skykeep
-account's `library.db` directly using Windows SQLite. Refresh re-reads the local
-database. NoteSys uses a read-only connection and supports common Notes, Reminders,
-Calendar and Contacts table names. This view shows cached rows. It does not run
-Skykeep's account sync, edit its records, or expand recurring events. Library
-schemas with different tables can use the existing Skykeep connection or JSON
-snapshots. Drive and Photos use their respective local folders.
