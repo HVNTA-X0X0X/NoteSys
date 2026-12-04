@@ -1,0 +1,14 @@
+# One line-ending rule for everyone: text is stored with LF, and Windows checkouts get CRLF on their own.
+* text=auto
+*.rs text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.png binary
+*.ico binary
+*.ttf binary
+*.traineddata binary
+*.zip binary

@@ -1,0 +1,8 @@
+[package]
+name = "notesys-design-system"
+version = "3.7.0-rc.15"
+rust-version = "1.88"
+edition = "2024"
+description = "Centralized GUI-independent design tokens, typography, numbers, accessibility, and motion for NoteSys"
+
+[dependencies]

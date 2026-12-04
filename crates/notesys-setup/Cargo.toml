@@ -1,0 +1,33 @@
+[package]
+name = "notesys-setup"
+version = "0.5.0"
+rust-version = "1.88"
+edition = "2024"
+description = "NoteSys Windows installer"
+build = "build.rs"
+
+[[bin]]
+name = "NoteSys-Setup"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+egui = "0.31"
+flate2 = "1"
+zip = { version = "2.4", default-features = false, features = ["deflate"] }
+rfd = "0.15"
+dirs = "6.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
+mslnk = "0.1"
+windows-sys = { version = "0.59", features = ["Win32_UI_Shell"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[build-dependencies]
+embed-resource = "3"
