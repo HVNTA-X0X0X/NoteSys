@@ -1,0 +1,139 @@
+[package]
+name = "notesys"
+version = "0.5.0"
+rust-version = "1.92"
+edition = "2024"
+description = "NoteSys v0.5.0: NSM UI, NoteSysIcons Morphicons, Word-familiar editor, Knowledge 2.0, Focus Flight & Fat LTO"
+build = "build.rs"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = [
+    "default_fonts",
+    "wgpu",
+    "glow",
+    "persistence",
+] }
+egui = "0.31"
+serde = { version = "1.0", features = ["derive", "rc"] }
+serde_json = "1.0"
+uuid = { version = "1.16", features = ["v4", "serde"] }
+regex = "1"
+csv = "1.4"
+calamine = { version = "0.31", default-features = false }
+pulldown-cmark = { version = "0.13", default-features = false }
+url = "2"
+chrono = { version = "0.4", features = ["serde"] }
+zip = { version = "2.4", default-features = false, features = ["deflate"] }
+crc32fast = "1"
+flate2 = "1.1"
+lzxc = "=0.2.0"
+lzxd = "=0.2.7"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff"] }
+rfd = "0.15"
+dirs = "6.0"
+arboard = "3.4"
+lopdf = "0.35"
+hayro = "=0.7.1"
+resvg = { version = "0.45", default-features = false }
+ttf-parser = "0.25"
+tempfile = "3"
+roxmltree = "0.20"
+cpal = "0.15"
+hound = "3.5"
+thiserror = "2.0"
+rayon = "1.12"
+rustc-hash = "2.1"
+smallvec = "1.16"
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "download-binaries", "tls-rustls", "copy-dylibs", "api-20"] }
+apex-ocr-core = { path = "crates/apex-ocr-core", default-features = false, features = ["http"] }
+notesys-design-system = { path = "crates/notesys-design-system" }
+notesys-renderer = { path = "crates/notesys-renderer" }
+notesys-text = { path = "crates/notesys-text" }
+notesys-print = { path = "crates/notesys-print" }
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+sha2 = "0.10"
+getrandom = "0.2"
+zeroize = "1"
+plist = "1"
+serde_yaml = "0.9.34"
+rquickjs = { version = "0.11", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = ["Foundation_Collections", "Media_SpeechRecognition", "Media_SpeechSynthesis", "Storage_Streams", "UI_Input_Inking", "Win32_System_WinRT", "implement"] }
+windows-sys = { version = "0.59", features = ["Win32_UI_WindowsAndMessaging", "Win32_Foundation", "Win32_System_Registry", "Win32_UI_Input_Pointer", "Win32_UI_Input_KeyboardAndMouse", "Win32_Graphics_Dwm", "Win32_UI_Controls", "Win32_UI_Shell", "Win32_Graphics_Gdi", "Win32_UI_HiDpi", "Win32_System_Threading", "Win32_System_LibraryLoader", "Win32_Networking_WinHttp", "Win32_Security_Cryptography"] }
+raw-window-handle = "0.6"
+
+[target.'cfg(unix)'.dependencies]
+eframe = { version = "0.31", default-features = false, features = ["wayland", "x11"] }
+
+[features]
+default = ["egui"]
+egui = []
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "unwind"
+strip = "symbols"
+
+[profile.profiling]
+inherits = "release"
+debug = true
+strip = "none"
+
+[build-dependencies]
+embed-resource = "3"
+
+[workspace]
+members = ["crates/notesys-core", "crates/notesys-design-system", "crates/notesys-renderer", "crates/notesys-text", "crates/notesys-print", "crates/notesys-setup", "crates/notesys-pack", "crates/apex-ocr-core"]
+resolver = "2"
+
+# Argon2 at 64 MiB is unusably slow in an unoptimised build; optimise the crypto crates even in dev.
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3
+[profile.dev.package.chacha20poly1305]
+opt-level = 3
+[profile.dev.package.chacha20]
+opt-level = 3
+# Brush/image decoding and the stamp engine are far too slow unoptimised (a brush set took >1 min).
+[profile.dev.package.image]
+opt-level = 3
+[profile.dev.package.png]
+opt-level = 3
+[profile.dev.package.fdeflate]
+opt-level = 3
+[profile.dev.package.flate2]
+opt-level = 3
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+[profile.dev.package.notesys-core]
+opt-level = 2
+[profile.dev.package.hayro]
+opt-level = 3
+[profile.dev.package.hayro-syntax]
+opt-level = 3
+[profile.dev.package.hayro-interpret]
+opt-level = 3
+[profile.dev.package.vello_cpu]
+opt-level = 3
+[profile.dev.package.fearless_simd]
+opt-level = 3
+[profile.dev.package.kurbo]
+opt-level = 3
+[profile.dev.package.skrifa]
+opt-level = 3
+
+# Faster-to-build profile for iterating on performance work. Final numbers use `--release`.
+[profile.perf]
+inherits = "release"
+debug = true
+lto = false
+codegen-units = 16
+incremental = true
+
+[profile.release.package.windows]
+codegen-units = 16

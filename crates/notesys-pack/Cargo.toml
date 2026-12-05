@@ -1,0 +1,13 @@
+[package]
+name = "notesys-pack"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Builds NoteSys-Setup.exe by appending NoteSys.exe to the installer stub"
+
+[dependencies]
+flate2 = "1"
+zip = { version = "2.4", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+tempfile = "3"
