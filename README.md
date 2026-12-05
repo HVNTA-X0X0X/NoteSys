@@ -83,8 +83,3 @@ cargo test --release -p notesys bench_ -- --ignored --nocapture --test-threads=1
 - `crates/notesys-print` — Native document print pipeline.
 - `crates/apex-ocr-core` — Local ONNX OCR, preprocessing, layout reconstruction, and spell/math helpers.
 - `crates/notesys-setup` & `crates/notesys-pack` — Windows installer stub and payload packer.
-
-## Credits
-
-- `src/engine/fuzzy.rs` and the straight-line fit in `src/engine/gestures.rs` are adapted from [viveNotes](https://github.com/AquilaIgnis/viveNotes) (`FuzzyMatcher`, `StraightLineFit`) with the author's permission under the Source First License 1.1.
-- `src/engine/math.rs`, dark-paper ink adaptation (`RgbaColor::adapt_for_dark`), SVG export (`src/engine/svg_io.rs`), library backup, and rectangle-lasso utilities draw from `nebo-rs` (MIT license).
