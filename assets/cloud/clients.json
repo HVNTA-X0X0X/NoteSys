@@ -1,0 +1,6 @@
+{
+  "_comment": "Filled in ONCE by whoever publishes NoteSys (see docs/GET_API_KEYS.md). End users never see or type any of this: they click Connect and sign in.",
+  "google": { "client_id": "", "client_secret": "" },
+  "microsoft": { "client_id": "" },
+  "cloudkit": { "container": "", "api_token": "", "environment": "production" }
+}
