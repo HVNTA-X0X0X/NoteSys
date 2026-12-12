@@ -1,0 +1,680 @@
+library,public_reference_url,catalog_availability,project_scope,coverage,source_paths,windows_verification,implemented_behavior
+Honest UI,https://www.honestui.com/docs/components/accordion,public-listing,in-scope,workflow-source,src/ui/help_faqs.rs src/ui/look_page.rs,pending,Collapsible disclosure rows with morphing chevron
+Honest UI,https://www.honestui.com/docs/components/alert,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Inline semantic alert banner with status tint and optional dismiss
+Honest UI,https://www.honestui.com/docs/components/alert-dialog,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/library_view.rs,pending,Modal confirmation alert dialog with Escape dismiss
+Honest UI,https://www.honestui.com/docs/components/aspect-ratio,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Aspect-ratio locked container
+Honest UI,https://www.honestui.com/docs/components/autocomplete,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Filtered autocomplete input with one-click suggestions
+Honest UI,https://www.honestui.com/docs/components/avatar,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/library_view.rs,pending,Circular photo or accent monogram avatar with hairline ring
+Honest UI,https://www.honestui.com/docs/components/badge,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,Semantic status badge pill
+Honest UI,https://www.honestui.com/docs/components/breadcrumb,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Interactive folder ancestor breadcrumb trail
+Honest UI,https://www.honestui.com/docs/components/button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs,pending,Shared semantic action buttons
+Honest UI,https://www.honestui.com/docs/components/calendar,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Month grid with date selection and keyboard traversal
+Honest UI,https://www.honestui.com/docs/components/card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Hairline bordered card container with dark top specular rim
+Honest UI,https://www.honestui.com/docs/components/carousel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Horizontal carousel reel with previous/next controls
+Honest UI,https://www.honestui.com/docs/components/checkbox,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Accessible 4 px checkbox with keyboard Space and focus ring
+Honest UI,https://www.honestui.com/docs/components/collapsible,public-listing,in-scope,workflow-source,src/ui/look_page.rs,pending,Collapsible component gallery and settings groups
+Honest UI,https://www.honestui.com/docs/components/color-picker,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/settings.rs,pending,Accent and ink color swatch picker
+Honest UI,https://www.honestui.com/docs/components/combobox,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Filterable select combobox
+Honest UI,https://www.honestui.com/docs/components/command,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Command palette search and keyboard selection
+Honest UI,https://www.honestui.com/docs/components/context-menu,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/library_view.rs,pending,Spring-animated context menu popover
+Honest UI,https://www.honestui.com/docs/components/density,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Compact / Default / Spacious UI density selector
+Honest UI,https://www.honestui.com/docs/components/dialog,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/advanced_modals.rs,pending,Focused modal sheet dialog with backdrop and Escape dismiss
+Honest UI,https://www.honestui.com/docs/components/drawer,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/help_faqs.rs,pending,Slide-over help and inspector drawer
+Honest UI,https://www.honestui.com/docs/components/empty,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/help_faqs.rs,pending,Empty list feedback and recovery action
+Honest UI,https://www.honestui.com/docs/components/field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,"Notebook creation field labels, validation, and error text"
+Honest UI,https://www.honestui.com/docs/components/fieldset,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Titled fieldset container
+Honest UI,https://www.honestui.com/docs/components/form,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated local form fields with inline feedback
+Honest UI,https://www.honestui.com/docs/components/frame,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/surfaces.rs,pending,Multi-tier elevated surface frame
+Honest UI,https://www.honestui.com/docs/components/group,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/settings.rs,pending,Grouped settings rows with hairline dividers
+Honest UI,https://www.honestui.com/docs/components/input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated single-line text field
+Honest UI,https://www.honestui.com/docs/components/input-group,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Prefix-icon clearable input group
+Honest UI,https://www.honestui.com/docs/components/kanban-list,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/knowledge.rs,pending,Drag-and-drop Kanban board columns
+Honest UI,https://www.honestui.com/docs/components/label,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/theme.rs,pending,Role-based typography label
+Honest UI,https://www.honestui.com/docs/components/menu,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/library_view.rs,pending,Keyboard-friendly command menu
+Honest UI,https://www.honestui.com/docs/components/menubar,public-listing,in-scope,workflow-source,src/ui/text_editor.rs src/ui/toolbar_view.rs,pending,9-tab Word-familiar ribbon menubar
+Honest UI,https://www.honestui.com/docs/components/meter,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Library storage meter
+Honest UI,https://www.honestui.com/docs/components/native-select,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/settings.rs,pending,Native egui ComboBox selector
+Honest UI,https://www.honestui.com/docs/components/navigation-menu,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/settings.rs,pending,Sidebar and ribbon navigation rail
+Honest UI,https://www.honestui.com/docs/components/number-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Stepped numeric field with keyboard Up/Down
+Honest UI,https://www.honestui.com/docs/components/otp-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Segmented PIN / room-code OTP field
+Honest UI,https://www.honestui.com/docs/components/pagination,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,"Notebook page numbers, boundary buttons, pointer scrub, and keyboard navigation"
+Honest UI,https://www.honestui.com/docs/components/popover,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/text_editor.rs,pending,Viewport-clamped popover surface
+Honest UI,https://www.honestui.com/docs/components/preview-card,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Selected or hovered notebook preview with private-cover handling
+Honest UI,https://www.honestui.com/docs/components/progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Liquid and multi-segment progress indicator
+Honest UI,https://www.honestui.com/docs/components/radio-group,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Keyboard-navigable radio card group
+Honest UI,https://www.honestui.com/docs/components/resizable,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/mod.rs,pending,Workspace splitter with pointer and keyboard resizing
+Honest UI,https://www.honestui.com/docs/components/scroll-area,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/library_view.rs,pending,Virtualized smooth scroll area
+Honest UI,https://www.honestui.com/docs/components/select,public-listing,in-scope,workflow-source,src/ui/text_editor.rs src/ui/library_view.rs,pending,Styled dropdown select menu
+Honest UI,https://www.honestui.com/docs/components/separator,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/time_machine.rs,pending,Shared dividers in navigation and sheets
+Honest UI,https://www.honestui.com/docs/components/sheet,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/sheets.rs,pending,Elevated overlay sheet surface
+Honest UI,https://www.honestui.com/docs/components/skeleton,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Reduced-motion-safe shimmer skeleton loader
+Honest UI,https://www.honestui.com/docs/components/slider,public-listing,in-scope,workflow-source,src/ui/glass_controls.rs src/ui/widgets.rs,pending,Shared glass slider
+Honest UI,https://www.honestui.com/docs/components/spinner,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Vector arc loading spinner
+Honest UI,https://www.honestui.com/docs/components/switch,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/settings.rs,pending,Shared glass switch in Settings
+Honest UI,https://www.honestui.com/docs/components/table,public-listing,in-scope,workflow-source,src/ui/database.rs,pending,Editable table with virtualized rows
+Honest UI,https://www.honestui.com/docs/components/tabs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/kokonut.rs,pending,Spring-sliding pill tabs with swipe and keyboard arrows
+Honest UI,https://www.honestui.com/docs/components/textarea,public-listing,in-scope,workflow-source,src/ui/drafts_capture.rs src/ui/text_editor.rs,pending,Multiline rich/plain text editor surface
+Honest UI,https://www.honestui.com/docs/components/toast,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs,pending,Action feedback and progress toasts
+Honest UI,https://www.honestui.com/docs/components/toggle,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/settings.rs,pending,Immediate toggle control
+Honest UI,https://www.honestui.com/docs/components/toolbar,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/text_editor.rs,pending,Canvas and document editor toolbars
+Honest UI,https://www.honestui.com/docs/components/tooltip,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/widgets.rs,pending,Delayed hover tooltip
+Nexus UI,https://www.nexus-ui.com/components/action-stack,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/activity-rings,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Concentric spring activity rings
+Nexus UI,https://www.nexus-ui.com/components/add-to-bag,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/address-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/agent-run,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/agent-thinking,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/ai-composer,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/airmail-globe,public-listing,in-scope,workflow-source,src/ui/flight.rs src/ui/knowledge_map.rs,pending,Offline Natural Earth world map and route view
+Nexus UI,https://www.nexus-ui.com/components/animated-accordion,public-listing,in-scope,workflow-source,src/ui/help_faqs.rs src/ui/morph_icons.rs,pending,Spring chevron accordion disclosure
+Nexus UI,https://www.nexus-ui.com/components/animated-countdown,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/flight.rs,pending,Live countdown digits in Focus Flight
+Nexus UI,https://www.nexus-ui.com/components/animated-icons,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/animated-select-headline,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/animated-tabs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/kokonut.rs,pending,Spring-sliding pill tabs
+Nexus UI,https://www.nexus-ui.com/components/annotate-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Annotated highlight sweep text
+Nexus UI,https://www.nexus-ui.com/components/aquarium-prompt,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/ascii-wake,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/ask-nexus-input,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/aspect-crop,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/cutout.rs,pending,Aspect-ratio crop container and image cutout
+Nexus UI,https://www.nexus-ui.com/components/assign-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/avatar-group,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Overlapping monogram avatar stack
+Nexus UI,https://www.nexus-ui.com/components/background-boxes,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/background-gradient,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/balance-matrix,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Nexus UI,https://www.nexus-ui.com/components/beam-sweep-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/before-after,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Interactive draggable split compare control
+Nexus UI,https://www.nexus-ui.com/components/bell-toggle,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/bend-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/bending-rail,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/bento-grid,public-listing,in-scope,workflow-source,src/ui/kokonut.rs src/ui/study_view.rs,pending,Multi-column concentric bento dashboard cards
+Nexus UI,https://www.nexus-ui.com/components/black-hole-delete,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,Animated undoable deletion feedback
+Nexus UI,https://www.nexus-ui.com/components/bloom-gift-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/bolting-sliders,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Shared Liquid Glass sliders
+Nexus UI,https://www.nexus-ui.com/components/border-beam,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/box-spill,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/brain-atlas,public-listing,in-scope,workflow-source,src/ui/knowledge3.rs,pending,Interactive 3D anatomical Knowledge Brain
+Nexus UI,https://www.nexus-ui.com/components/breadcrumb-branch,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Hierarchical folder breadcrumb path
+Nexus UI,https://www.nexus-ui.com/components/bubble-cluster,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/bubble-tags,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive tag chips
+Nexus UI,https://www.nexus-ui.com/components/burst-like,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/capsule-toggles,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Spring-sliding segmented button group
+Nexus UI,https://www.nexus-ui.com/components/card-carousel-3d,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/card-reader-verify,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/card-stack-rotator,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/card-wear,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/catch-undo,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs src/ui/toolbar_view.rs,pending,Actionable undo toast and button
+Nexus UI,https://www.nexus-ui.com/components/charge-menu,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/chat-messages,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/chladni-upload,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Animated drag-over import dropzone
+Nexus UI,https://www.nexus-ui.com/components/cinematic-card-deck,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/circular-carousel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/clock-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Structured time selector
+Nexus UI,https://www.nexus-ui.com/components/cloth-banner,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/cloud-sync,public-listing,in-scope,workflow-source,src/ui/cloud_page.rs src/ui/nsm/mod.rs,pending,Local-first desktop cloud mirror status
+Nexus UI,https://www.nexus-ui.com/components/code-block,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/code-snippet,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/coin-focus,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/command-palette,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Command and document results in native search
+Nexus UI,https://www.nexus-ui.com/components/compare,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Side-by-side document compare view
+Nexus UI,https://www.nexus-ui.com/components/component-layers,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/consent-dock,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/context-menu,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/library_view.rs,pending,Spring-animated context menu popover
+Nexus UI,https://www.nexus-ui.com/components/context-meter,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/contribution-skyline,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/copy-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Clipboard copy button with timed check morph
+Nexus UI,https://www.nexus-ui.com/components/count-up-digits,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Spring-rolling tabular numeric KPI
+Nexus UI,https://www.nexus-ui.com/components/coupon-apply,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/cover-planner,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/crumple-to-trash,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/library_view.rs,pending,Reversible trash deletion animation
+Nexus UI,https://www.nexus-ui.com/components/cubes-grid,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/currency-swap,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/cursor-buddy,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/cursor-text-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/curved-reel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/dart-rating,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/date-wheels,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/days-slider,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Stepped duration Liquid Glass slider
+Nexus UI,https://www.nexus-ui.com/components/decay-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/dependent-form,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/depth-stack,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/depth-testimonials,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/dictation-card,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/mod.rs,pending,Offline speech-to-text dictation controls
+Nexus UI,https://www.nexus-ui.com/components/diff-review,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/time_machine.rs,pending,Object-level diff and log review
+Nexus UI,https://www.nexus-ui.com/components/diffusion-loader,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/dither-field,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/domino-progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/domino-select,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/dot-globe,public-listing,in-scope,workflow-source,src/ui/flight.rs src/ui/knowledge_map.rs,pending,Offline world map
+Nexus UI,https://www.nexus-ui.com/components/dot-sphere,public-listing,in-scope,workflow-source,src/ui/knowledge3.rs,pending,Interactive 3D Universe sphere
+Nexus UI,https://www.nexus-ui.com/components/download-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/draggable-card-stack,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Interactive card stack deck
+Nexus UI,https://www.nexus-ui.com/components/dune-bars,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Vertical bar chart
+Nexus UI,https://www.nexus-ui.com/components/dust-delete,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,Delete feedback with page undo
+Nexus UI,https://www.nexus-ui.com/components/dust-snap,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,GPU-batched dust disintegration effect
+Nexus UI,https://www.nexus-ui.com/components/dynamic-island,public-listing,in-scope,workflow-source,src/ui/notebook_open.rs src/ui/flight.rs,pending,Morphing floating status island HUD
+Nexus UI,https://www.nexus-ui.com/components/eclipse-toggle,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/morph_icons.rs,pending,Sun/Moon theme toggle
+Nexus UI,https://www.nexus-ui.com/components/effort-slider,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Stepped Liquid Glass slider
+Nexus UI,https://www.nexus-ui.com/components/elastic-stepper,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/elemental-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/emoji-reactions,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/empty-chart,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/nsm/mod.rs,pending,Empty chart state fallback
+Nexus UI,https://www.nexus-ui.com/components/empty-projects,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Empty workspace dropzone & prompt
+Nexus UI,https://www.nexus-ui.com/components/empty-team,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Empty state card
+Nexus UI,https://www.nexus-ui.com/components/encrypted-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Hover-to-reveal scrambled text
+Nexus UI,https://www.nexus-ui.com/components/expandable-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/face-scan-morph,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/falloff-accordion,public-listing,in-scope,workflow-source,src/ui/help_faqs.rs src/ui/morph_icons.rs,pending,Cascading disclosure accordion
+Nexus UI,https://www.nexus-ui.com/components/fan-deck,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/feature-tools-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/feedback-pill,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/ferrofluid-record,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/motion.rs,pending,Audio recording indicator and wave display
+Nexus UI,https://www.nexus-ui.com/components/file-drop,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Live drag-over and import action
+Nexus UI,https://www.nexus-ui.com/components/flap-clock,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/flight.rs,pending,Split-flap and odometer time readout
+Nexus UI,https://www.nexus-ui.com/components/flight-tracker,public-listing,in-scope,workflow-source,src/ui/flight.rs,pending,Interactive Focus Flight world map and boarding pass
+Nexus UI,https://www.nexus-ui.com/components/floating-dock,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/overlays.rs,pending,Bottom-center magnifying canvas tool dock
+Nexus UI,https://www.nexus-ui.com/components/focus-board,public-listing,in-scope,workflow-source,src/ui/knowledge3.rs src/ui/study_view.rs,pending,Visual board and Focus Theater
+Nexus UI,https://www.nexus-ui.com/components/focus-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/focus-mode,public-listing,in-scope,workflow-source,src/ui/flight.rs src/ui/text_editor.rs,pending,Focus Flight & typewriter focus mode
+Nexus UI,https://www.nexus-ui.com/components/fold-balance,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Nexus UI,https://www.nexus-ui.com/components/fold-gallery,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/fold-note,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Interactive flip note card
+Nexus UI,https://www.nexus-ui.com/components/folder-path,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Interactive folder path breadcrumb
+Nexus UI,https://www.nexus-ui.com/components/folder-peek,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/folder-tree,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_vault.rs,pending,Hierarchical vault folder tree
+Nexus UI,https://www.nexus-ui.com/components/folder-upload,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Folder/file import dropzone
+Nexus UI,https://www.nexus-ui.com/components/forecast-status,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Nexus UI,https://www.nexus-ui.com/components/forge-ai-command-bar,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/frost-input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/frozen-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/fuse-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/generate-image,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/genie-uploader,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Animated file import dropzone
+Nexus UI,https://www.nexus-ui.com/components/ghost-autocomplete,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Inline autocomplete suggestions
+Nexus UI,https://www.nexus-ui.com/components/glass-bubbles,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/glass-compare,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Draggable split comparison view
+Nexus UI,https://www.nexus-ui.com/components/glass-drop,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/glass-edit,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/glass-lens,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/glass-login-stack,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/sheets.rs,pending,Local vault password lock sheet
+Nexus UI,https://www.nexus-ui.com/components/glass-recorder,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/motion.rs,pending,WASAPI audio-synced ink recorder
+Nexus UI,https://www.nexus-ui.com/components/global-deploy,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/glow-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/glow-dock,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/overlays.rs,pending,Magnifying canvas tool dock
+Nexus UI,https://www.nexus-ui.com/components/glowing-effect-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/glyph-flow,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/glyph-rain,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/gold-star-rating,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive 5-star rating
+Nexus UI,https://www.nexus-ui.com/components/goo-reorder,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/gooey-search-input,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/nsm/mod.rs,pending,Animated quick search bar
+Nexus UI,https://www.nexus-ui.com/components/halo-hero,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/halo-switch,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Refractive Liquid Switch
+Nexus UI,https://www.nexus-ui.com/components/heat-field,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/highlight-popover,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/hold-to-confirm,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Press-and-hold destructive confirm button
+Nexus UI,https://www.nexus-ui.com/components/hold-to-record,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/mod.rs,pending,Audio recording trigger
+Nexus UI,https://www.nexus-ui.com/components/home-scenes,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/hop-labels,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/hover-highlight-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Hover sweep highlight text
+Nexus UI,https://www.nexus-ui.com/components/image-galleries,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/image-press,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/image-trail,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/images-badge,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/income-stream,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Nexus UI,https://www.nexus-ui.com/components/infinite-moving-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/ink-autosave,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/state.rs,pending,Non-blocking background ink autosave indicator
+Nexus UI,https://www.nexus-ui.com/components/ink-drop-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/ink-theme-switch,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/morph_icons.rs,pending,Sun/Moon morphing dark-mode switch
+Nexus UI,https://www.nexus-ui.com/components/inspect-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/text_editor.rs,pending,Dynamic text readout and inspector
+Nexus UI,https://www.nexus-ui.com/components/intelligence-glow,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/interactive-globe-explorer,public-listing,in-scope,workflow-source,src/ui/flight.rs src/ui/knowledge_map.rs,pending,Interactive offline world map explorer
+Nexus UI,https://www.nexus-ui.com/components/invite-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/island-morph,public-listing,in-scope,workflow-source,src/ui/notebook_open.rs src/ui/flight.rs,pending,Morphing HUD pill
+Nexus UI,https://www.nexus-ui.com/components/jelly-splitter,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/mod.rs,pending,Spring-damped split workspace divider
+Nexus UI,https://www.nexus-ui.com/components/lanyard-badge,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/layout-switch,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Grid/list and layout switcher
+Nexus UI,https://www.nexus-ui.com/components/led-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/lens-search,public-listing,in-scope,workflow-source,src/ui/command_palette.rs src/ui/library_view.rs,pending,Quick search bar
+Nexus UI,https://www.nexus-ui.com/components/lenticular-pass,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/lightfall,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/like-burst,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/link-preview,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/liquid-dial,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive detent value dial
+Nexus UI,https://www.nexus-ui.com/components/liquid-funnel,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Stage funnel breakdown
+Nexus UI,https://www.nexus-ui.com/components/liquid-gauge,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Animated liquid progress pill
+Nexus UI,https://www.nexus-ui.com/components/liquid-pagination,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,"Liquid indicator, direct selection, drag, bounded fling, arrow keys and endpoints"
+Nexus UI,https://www.nexus-ui.com/components/liquid-send,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/liquid-smoke,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/liquid-status,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/liquid-tabs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/kokonut.rs,pending,Spring-sliding pill tabs
+Nexus UI,https://www.nexus-ui.com/components/lit-keyboard,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Highlighted shortcut keycap keyboard
+Nexus UI,https://www.nexus-ui.com/components/live-summary,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/loupe-lens,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/mac-keyboard,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Visual shortcut keyboard deck
+Nexus UI,https://www.nexus-ui.com/components/magic-calendar,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Interactive month calendar popover
+Nexus UI,https://www.nexus-ui.com/components/magnet-select,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/magnify-dock,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/overlays.rs,pending,Pointer proximity changes tool sizes and selects canvas tools
+Nexus UI,https://www.nexus-ui.com/components/marble-progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/matrix-loaders,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Nexus UI,https://www.nexus-ui.com/components/melt-type,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/mercury-switch,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Refractive Liquid Switch
+Nexus UI,https://www.nexus-ui.com/components/mercury-tabs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/kokonut.rs,pending,Spring-sliding pill tabs
+Nexus UI,https://www.nexus-ui.com/components/mercury-upload,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Fluid hover import dropzone
+Nexus UI,https://www.nexus-ui.com/components/mesh-net,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/message-composer,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/metal-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/metal-orbs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/meteors,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/milestone-timeline,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/time_machine.rs,pending,Revision milestone timeline
+Nexus UI,https://www.nexus-ui.com/components/model-picker,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/molten-hold,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Press-and-hold confirmation button
+Nexus UI,https://www.nexus-ui.com/components/money-goo,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/mood-wheel,public-listing,in-scope,workflow-source,src/ui/knowledge3.rs,pending,Daily Journal mood selector
+Nexus UI,https://www.nexus-ui.com/components/morph-cursor,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/morphing-dialog,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/motion.rs,pending,Spring-animated modal dialog
+Nexus UI,https://www.nexus-ui.com/components/morphing-text,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Morphing dynamic text readout
+Nexus UI,https://www.nexus-ui.com/components/motion-layer-scroller,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/murmur,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/nebula-glass-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/neon-star-rating,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive star rating
+Nexus UI,https://www.nexus-ui.com/components/no-results,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/command_palette.rs,pending,No matching results empty state with Clear filter
+Nexus UI,https://www.nexus-ui.com/components/notch-send,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/notification-center,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/sileo_toast.rs,pending,Grouped notification feed
+Nexus UI,https://www.nexus-ui.com/components/notification-stack,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs src/ui/nsm/mod.rs,pending,Stacked dismissible notifications
+Nexus UI,https://www.nexus-ui.com/components/odometer-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/flight.rs,pending,Rolling odometer numeric display
+Nexus UI,https://www.nexus-ui.com/components/oracle-orb,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/orb-nav,public-listing,in-scope,workflow-source,src/ui/radial.rs src/ui/orb.rs,pending,Radial tool navigation wheel and activity orb
+Nexus UI,https://www.nexus-ui.com/components/orbital-loader,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/order-tracking,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/origami-pricing,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/otp-input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Segmented OTP / PIN code input
+Nexus UI,https://www.nexus-ui.com/components/packet-router,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/page-curl,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Interactive Page Flip reading view
+Nexus UI,https://www.nexus-ui.com/components/paperclip-attach,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/particle-mark,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/particle-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/password-strength,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Local password strength indicator
+Nexus UI,https://www.nexus-ui.com/components/pearl-drop,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/peek-login,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/sheets.rs,pending,Local password unlock sheet
+Nexus UI,https://www.nexus-ui.com/components/peel-delete,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,Reversible deletion feedback
+Nexus UI,https://www.nexus-ui.com/components/persona-reminder,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/phone-input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/photo-tunnel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/piano-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/pixel-atlas,public-listing,in-scope,workflow-source,src/ui/knowledge_map.rs,pending,Offline raster/Natural Earth map viewer
+Nexus UI,https://www.nexus-ui.com/components/pixel-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/pixel-select,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/pluck-frame,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/polaroid-develop,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/portal-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/pressure-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Kinetic weighted display text
+Nexus UI,https://www.nexus-ui.com/components/price-odometer,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/flight.rs,pending,Rolling odometer digits
+Nexus UI,https://www.nexus-ui.com/components/print-styles,public-listing,in-scope,workflow-source,src/ui/text_editor.rs src/ui/sheets.rs,pending,Page setup and native print pipeline
+Nexus UI,https://www.nexus-ui.com/components/private-send,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/profile-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/profile-orbit,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/progress-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Button with progress/hold feedback
+Nexus UI,https://www.nexus-ui.com/components/project-index,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/pull-cord,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/pull-to-refresh,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/pulse-dashboard-kpis,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Rolling KPI stat card row
+Nexus UI,https://www.nexus-ui.com/components/pulse-monitor,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/settings.rs,pending,Live latency sparkline monitor
+Nexus UI,https://www.nexus-ui.com/components/pumpkin-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/race-bars,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Ranked horizontal bar list
+Nexus UI,https://www.nexus-ui.com/components/radio-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Card-style radio selection group
+Nexus UI,https://www.nexus-ui.com/components/range-calendar,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Date selection calendar grid
+Nexus UI,https://www.nexus-ui.com/components/reading-spine,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/text_editor.rs,pending,Reading progress spine
+Nexus UI,https://www.nexus-ui.com/components/real-time-cursors,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/receipt-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/receipt-unfold,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/ribbon-gallery,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/rim-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/ring-gallery,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/ripple-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/ripple-now-playing,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/ripple-toast,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs,pending,Animated toast feedback
+Nexus UI,https://www.nexus-ui.com/components/rotating-headline,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/row-editor,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/database_clipboard.rs,pending,Inline Data Grid row and cell editor
+Nexus UI,https://www.nexus-ui.com/components/ruler-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/canvas/instruments.rs,pending,Ticked ruler dial and canvas ruler
+Nexus UI,https://www.nexus-ui.com/components/runaway-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/sagging-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/sand-drift-gallery,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/sand-timer,public-listing,in-scope,workflow-source,src/ui/flight.rs src/ui/nsm/mod.rs,pending,Focus Flight countdown timer
+Nexus UI,https://www.nexus-ui.com/components/scoped-search,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Scoped tab-filtered command palette search
+Nexus UI,https://www.nexus-ui.com/components/scratch-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/scroll-progress-bar,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/text_editor.rs,pending,Live document reading progress bar
+Nexus UI,https://www.nexus-ui.com/components/scroll-reveal-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/scrub-inputs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/search-modal,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Global Ctrl+K command and notebook search modal
+Nexus UI,https://www.nexus-ui.com/components/seat-crowd,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/seek-search,public-listing,in-scope,workflow-source,src/ui/command_palette.rs src/ui/help_faqs.rs,pending,Instant fuzzy search
+Nexus UI,https://www.nexus-ui.com/components/shader-flow,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/shapeshift-hero,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/shared-element-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/shatter-mark,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/shredder-delete,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,Reversible deletion feedback
+Nexus UI,https://www.nexus-ui.com/components/sign-and-seal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/signup-form,public-listing,in-scope,workflow-source,src/ui/onboarding.rs,pending,Local offline account setup form
+Nexus UI,https://www.nexus-ui.com/components/silk-print,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/skeleton-loader,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Animated skeleton placeholder
+Nexus UI,https://www.nexus-ui.com/components/skeleton-morph,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Skeleton loading placeholder
+Nexus UI,https://www.nexus-ui.com/components/skeleton-morph-rows,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Row skeleton loading state
+Nexus UI,https://www.nexus-ui.com/components/sleep-score,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Radial score and streak summary card
+Nexus UI,https://www.nexus-ui.com/components/slide-to-confirm,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Draggable slide-to-confirm destructive bar
+Nexus UI,https://www.nexus-ui.com/components/slingshot-send,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/slosh-slider,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Velocity-reactive slosh slider demo (LiquidSlider in prod)
+Nexus UI,https://www.nexus-ui.com/components/smart-light,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/smear-carousel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/soap-bubble,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/sort-stack,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/sound-mark,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/sparkles,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/spectra-frame,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/spend-donut,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Donut category breakdown chart
+Nexus UI,https://www.nexus-ui.com/components/spend-strip,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Multi-segment stage strip
+Nexus UI,https://www.nexus-ui.com/components/squeeze-progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/squiggly-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Vector wave-underlined text
+Nexus UI,https://www.nexus-ui.com/components/stack-reel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/stagger-menu,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/stamp-swirl,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/standing-calendar,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Review activity calendar heatmap
+Nexus UI,https://www.nexus-ui.com/components/stateful-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,State-honest primary/loading/success button
+Nexus UI,https://www.nexus-ui.com/components/status-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/status-morph,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/status-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/step-player,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/sticker-toss,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/stock-line,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Multi-series line chart
+Nexus UI,https://www.nexus-ui.com/components/storage-clean,public-listing,in-scope,workflow-source,src/ui/settings.rs src/ui/nsm/mod.rs,pending,Storage footprint meter & notebook compaction
+Nexus UI,https://www.nexus-ui.com/components/streak-counter,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Study streak counter pill
+Nexus UI,https://www.nexus-ui.com/components/streaming-answer,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/stretch-nav,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/svg-noise-shader,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/swatch-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,Interactive color swatch strip
+Nexus UI,https://www.nexus-ui.com/components/swipe-stack,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Navigable card stack
+Nexus UI,https://www.nexus-ui.com/components/sync-ring,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/orb.rs,pending,Activity sync indicator ring
+Nexus UI,https://www.nexus-ui.com/components/tag-pit,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tag chip collection
+Nexus UI,https://www.nexus-ui.com/components/tank-recorder,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/motion.rs,pending,Audio recording strip
+Nexus UI,https://www.nexus-ui.com/components/tape-shelf,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/target-bars,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Bar + target trend chart
+Nexus UI,https://www.nexus-ui.com/components/tear-off-coupon,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Nexus UI,https://www.nexus-ui.com/components/tear-off-ticket,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/terminal,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Monospace diagnostic log viewer
+Nexus UI,https://www.nexus-ui.com/components/testimonial-wall,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/tethered-submit,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/text-generate-effect,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/text-reveal-card,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/thermo-dial,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/thinking-matrix,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/thinking-synapse,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/three-d-folder,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/throw-wheel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/tick-slider,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Ticked Liquid Glass slider
+Nexus UI,https://www.nexus-ui.com/components/tilt-pass,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/time-chips,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Nexus UI,https://www.nexus-ui.com/components/time-scrubber,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/toast-stack,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs,pending,Multi-card spring toast stack
+Nexus UI,https://www.nexus-ui.com/components/todo-list,public-listing,in-scope,workflow-source,src/ui/knowledge_tasks.rs src/ui/nsm/mod.rs,pending,Interactive local task list
+Nexus UI,https://www.nexus-ui.com/components/todo-tower,public-listing,in-scope,workflow-source,src/ui/knowledge_tasks.rs src/ui/nsm/mod.rs,pending,Stacked task progress list
+Nexus UI,https://www.nexus-ui.com/components/tracing-spotlight-panel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/traffic-bars,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Horizontal ranked bar chart
+Nexus UI,https://www.nexus-ui.com/components/travelling-tooltip,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/toolbar_view.rs,pending,Smooth hover tooltip
+Nexus UI,https://www.nexus-ui.com/components/typewriter-effect,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/text_editor.rs,pending,Monospace typewriter text readout
+Nexus UI,https://www.nexus-ui.com/components/typing-indicator,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Nexus UI,https://www.nexus-ui.com/components/upload-chips,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Import file status chips
+Nexus UI,https://www.nexus-ui.com/components/upload-dropzone,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Drag-and-drop import dropzone
+Nexus UI,https://www.nexus-ui.com/components/upload-morph,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Animated import status
+Nexus UI,https://www.nexus-ui.com/components/usage-stack,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Storage footprint meter and stage bar
+Nexus UI,https://www.nexus-ui.com/components/vector-tilt-scene,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Nexus UI,https://www.nexus-ui.com/components/venom-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/vine-progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/vinyl-player,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/voice-dots,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/orb.rs,pending,Audio/dictation activity indicator
+Nexus UI,https://www.nexus-ui.com/components/voice-morph,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/orb.rs,pending,Audio/dictation state orb
+Nexus UI,https://www.nexus-ui.com/components/voice-orb,public-listing,in-scope,workflow-source,src/ui/orb.rs src/ui/toolbar_view.rs,pending,Animated status orb
+Nexus UI,https://www.nexus-ui.com/components/wake-slider,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/glass_controls.rs,pending,Velocity-reactive slider physics
+Nexus UI,https://www.nexus-ui.com/components/wallet-stack,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/warp-cta,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/warp-speed-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Nexus UI,https://www.nexus-ui.com/components/wave-confirm,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/wave-trimmer,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Interactive waveform scrubber and trim handles
+Nexus UI,https://www.nexus-ui.com/components/weather-puck,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/web-sling-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Nexus UI,https://www.nexus-ui.com/components/wheel-selector,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Nexus UI,https://www.nexus-ui.com/components/widget-morph,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/window-seat-toggle,public-listing,in-scope,workflow-source,src/ui/flight.rs,pending,Focus Flight seat selector
+Nexus UI,https://www.nexus-ui.com/components/withdrawal-sheet,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Nexus UI,https://www.nexus-ui.com/components/word-magnet,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Nexus UI,https://www.nexus-ui.com/components/workflow-network,public-listing,in-scope,workflow-source,src/ui/links.rs src/ui/nsm/charts.rs,pending,Interactive note link graph and Sankey flow
+Nexus UI,https://www.nexus-ui.com/components/zipper-reveal,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,Fused NSM UI desktop interaction primitive
+Kokonut UI,https://kokonutui.com/docs/ai/ai-agent-lanes,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-attachment,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-autocomplete,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-branches,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-checkout,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-citations,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-code-run,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-connect,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-context-meter,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-diff-review,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-handoff,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-inline-edit,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-input-search,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-loading,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-memory,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-message-queue,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-model-selector,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-order-status,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-post,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-prompt,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-redact,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-schedule,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-send,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-text-loading,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-token-alternatives,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-tool-approval,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-tool-calls,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-upload,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/ai-voice,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/image-generation-card,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/ai/slash-command-menu,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/backgrounds/background-paths,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/caustics-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/dither-reveal-hero,pro-listed,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/dot-field,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/drape-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/flow-field,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/halftone-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/ink-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/rain-glass-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/rhythm-hero,pro-listed,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/shape-hero,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/backgrounds/topo-background,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Procedural reduced-motion-safe ambient vector backdrop
+Kokonut UI,https://kokonutui.com/docs/buttons/attract-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/bell-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/cart-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/command-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Quick search button with Ctrl+K keycap
+Kokonut UI,https://kokonutui.com/docs/buttons/gradient-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/hold-button,public-listing,in-scope,workflow-source,src/ui/kokonut.rs src/ui/look_page.rs,pending,Hold to reset appearance
+Kokonut UI,https://kokonutui.com/docs/buttons/morph-popover,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/particle-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/pay-button,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/pull-cord,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/save-button,public-listing,in-scope,workflow-source,src/ui/text_editor.rs src/ui/nsm/mod.rs,pending,Native Save button with Ctrl+S
+Kokonut UI,https://kokonutui.com/docs/buttons/slide-text-button,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/buttons/slide-to-confirm,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Draggable slide-to-confirm destructive bar
+Kokonut UI,https://kokonutui.com/docs/buttons/switch-button,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/settings.rs,pending,Tactile switch control
+Kokonut UI,https://kokonutui.com/docs/buttons/tear-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tactile NSM UI action button with spring press and focus ring
+Kokonut UI,https://kokonutui.com/docs/buttons/undo-button,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/text_editor.rs,pending,Tactile undo trigger with Ctrl+Z
+Kokonut UI,https://kokonutui.com/docs/buttons/v0-button,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+Kokonut UI,https://kokonutui.com/docs/cards/account-card,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/settings.rs,pending,Local account profile card
+Kokonut UI,https://kokonutui.com/docs/cards/activity-terrain,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Fused NSM UI native desktop equivalent
+Kokonut UI,https://kokonutui.com/docs/cards/apple-activity-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Concentric multi-ring task completion card
+Kokonut UI,https://kokonutui.com/docs/cards/bento-grid,public-listing,in-scope,workflow-source,src/ui/kokonut.rs src/ui/study_view.rs,pending,Multi-column concentric bento dashboard cards
+Kokonut UI,https://kokonutui.com/docs/cards/boarding-pass,public-listing,in-scope,workflow-source,src/ui/flight.rs,pending,Boarding-pass display in Focus Flight
+Kokonut UI,https://kokonutui.com/docs/cards/card-flip,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Spring flip card for active recall
+Kokonut UI,https://kokonutui.com/docs/cards/card-stack,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Interactive stacked card deck
+Kokonut UI,https://kokonutui.com/docs/cards/carousel-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Horizontal card carousel
+Kokonut UI,https://kokonutui.com/docs/cards/currency-transfer,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Kokonut UI,https://kokonutui.com/docs/cards/lightbox-grid,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Kokonut UI,https://kokonutui.com/docs/cards/liquid-gauge,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Animated liquid progress pill
+Kokonut UI,https://kokonutui.com/docs/cards/liquid-glass-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Kokonut UI,https://kokonutui.com/docs/cards/metric-card,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Rolling KPI stat card
+Kokonut UI,https://kokonutui.com/docs/cards/notification-stack,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs src/ui/nsm/mod.rs,pending,Stacked dismissible notifications
+Kokonut UI,https://kokonutui.com/docs/cards/onboarding-checklist,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Spring progress ring checklist
+Kokonut UI,https://kokonutui.com/docs/cards/page-flip,public-listing,in-scope,workflow-source,src/ui/kokonut.rs src/ui/text_editor.rs,pending,Page Flip in reading mode
+Kokonut UI,https://kokonutui.com/docs/cards/receipt-printer,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Kokonut UI,https://kokonutui.com/docs/cards/spending-ring,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native vector analytics chart card
+Kokonut UI,https://kokonutui.com/docs/cards/uptime-card,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/settings.rs,pending,Live autosave latency uptime bar chart
+Kokonut UI,https://kokonutui.com/docs/feedback/empty-state,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/command_palette.rs,pending,Consistent zero-slop empty state card
+Kokonut UI,https://kokonutui.com/docs/feedback/helpful-rating,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive star rating
+Kokonut UI,https://kokonutui.com/docs/feedback/inline-alert,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Inline status alert banner
+Kokonut UI,https://kokonutui.com/docs/feedback/promise-toast,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs src/ui/notebook_open.rs,pending,Async loading-to-result status feedback
+Kokonut UI,https://kokonutui.com/docs/feedback/save-status,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/mod.rs,pending,Live Saved / Saving / Unsaved / Failed status badge
+Kokonut UI,https://kokonutui.com/docs/feedback/stacked-empty-state,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/help_faqs.rs,pending,Empty state card with recovery CTA
+Kokonut UI,https://kokonutui.com/docs/inputs/amount-pad,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/inputs/avatar-picker,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/settings.rs,pending,Local profile picture and monogram avatar picker
+Kokonut UI,https://kokonutui.com/docs/inputs/card-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Kokonut UI,https://kokonutui.com/docs/inputs/detent-dial,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Ticked detent angle/value dial
+Kokonut UI,https://kokonutui.com/docs/inputs/file-upload,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Drag-and-drop import dropzone
+Kokonut UI,https://kokonutui.com/docs/inputs/liquid-slider,public-listing,in-scope,workflow-source,src/ui/glass_controls.rs src/ui/widgets.rs,pending,Shared native glass controls
+Kokonut UI,https://kokonutui.com/docs/inputs/loader,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/orb.rs,pending,Native vector loading indicator
+Kokonut UI,https://kokonutui.com/docs/inputs/location-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/inputs/platform-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/inputs/price-range,pro-listed,in-scope,workflow-source,src/ui/widgets.rs src/ui/glass_controls.rs,pending,Bounded range Liquid Glass slider
+Kokonut UI,https://kokonutui.com/docs/inputs/seat-map,public-listing,in-scope,workflow-source,src/ui/flight.rs,pending,Focus Flight cabin seat picker
+Kokonut UI,https://kokonutui.com/docs/inputs/signature-pad,public-listing,in-scope,workflow-source,src/ui/canvas/viewport.rs src/ui/state.rs,pending,Vector stylus signature capture
+Kokonut UI,https://kokonutui.com/docs/inputs/slot-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/inputs/stay-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/inputs/swatch-fan,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Interactive color swatch fan
+Kokonut UI,https://kokonutui.com/docs/inputs/team-selector,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Kokonut UI,https://kokonutui.com/docs/inputs/timezone-planner,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Kokonut UI,https://kokonutui.com/docs/inputs/tip-selector,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated NSM UI desktop input and picker control
+Kokonut UI,https://kokonutui.com/docs/inputs/wheel-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Interactive Liquid Slider / detent dial / stepped selector
+Kokonut UI,https://kokonutui.com/docs/media/audio-player-card,pro-listed,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/nsm/motion.rs,pending,Audio playback strip with transcript and wave scrubber
+Kokonut UI,https://kokonutui.com/docs/media/clip-trimmer,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Interactive clip start/end trimmer
+Kokonut UI,https://kokonutui.com/docs/media/contact-sheet,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/preview.rs,pending,Thumbnail contact sheet grid
+Kokonut UI,https://kokonutui.com/docs/media/focal-point-picker,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Rule-of-thirds interactive focal point picker
+Kokonut UI,https://kokonutui.com/docs/media/photo-straighten,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Interactive photo straighten angle and focal picker
+Kokonut UI,https://kokonutui.com/docs/media/synced-transcript,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs,pending,"Local captions with voice playback following, timed segments and manual reading"
+Kokonut UI,https://kokonutui.com/docs/navigation/action-search-bar,public-listing,in-scope,workflow-source,src/ui/command_palette.rs src/ui/nsm/mod.rs,pending,Command palette action search bar
+Kokonut UI,https://kokonutui.com/docs/navigation/marking-menu,public-listing,in-scope,workflow-source,src/ui/radial.rs,pending,Radial quick-tool marking wheel
+Kokonut UI,https://kokonutui.com/docs/navigation/morphic-navbar,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,Adaptive workspace tab bar and toolbar
+Kokonut UI,https://kokonutui.com/docs/navigation/profile-dropdown,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/onboarding.rs,pending,Account avatar menu popover
+Kokonut UI,https://kokonutui.com/docs/navigation/scroll-index,public-listing,in-scope,workflow-source,src/ui/kokonut_suite.rs src/ui/sidebar_view.rs,pending,Outline section navigation with mouse and focused arrow keys
+Kokonut UI,https://kokonutui.com/docs/navigation/smooth-drawer,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/help_faqs.rs,pending,Animated slide-over drawer
+Kokonut UI,https://kokonutui.com/docs/navigation/smooth-tab,public-listing,in-scope,workflow-source,src/ui/kokonut.rs,pending,"Spring tab indicator, click and keyboard navigation"
+Kokonut UI,https://kokonutui.com/docs/navigation/stack-panel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/motion.rs,pending,"NSM UI concentric card, stack, or gallery container"
+Kokonut UI,https://kokonutui.com/docs/navigation/status-island,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/notebook_open.rs,pending,Floating status pill HUD
+Kokonut UI,https://kokonutui.com/docs/navigation/toolbar,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/text_editor.rs,pending,Canvas and document editor toolbars
+Kokonut UI,https://kokonutui.com/docs/texts/cradle-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/texts/dynamic-text,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Animated word-count dynamic text readout
+Kokonut UI,https://kokonutui.com/docs/texts/glitch-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Kinetic display text
+Kokonut UI,https://kokonutui.com/docs/texts/kinetic-type-hero,pro-listed,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/texts/marker-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/study_view.rs,pending,Marker sweep text highlight
+Kokonut UI,https://kokonutui.com/docs/texts/plucked-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/texts/shadow-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/texts/split-flap-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Split-flap kinetic character display
+Kokonut UI,https://kokonutui.com/docs/texts/spoiler-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/look_page.rs,pending,Click-to-reveal dotted spoiler veil
+Kokonut UI,https://kokonutui.com/docs/texts/swoosh-text,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/nsm/mod.rs,pending,Kinetic and dynamic typography renderer
+Kokonut UI,https://kokonutui.com/docs/texts/type-writer,public-listing,in-scope,workflow-source,src/ui/nsm/motion.rs src/ui/text_editor.rs,pending,Monospace typewriter presentation and focus mode
+BoardUI,https://www.boardui.com/components/accordion,public-listing,in-scope,workflow-source,src/ui/help_faqs.rs src/ui/look_page.rs,pending,Collapsible disclosure rows with morphing chevron
+BoardUI,https://www.boardui.com/components/activity-rings-card,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Concentric activity rings summary
+BoardUI,https://www.boardui.com/components/agent-creator,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/agent-limits-card,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/agent-progress,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/agent-thinking,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/ai-chat,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/ai-image-generation,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/ai-profile,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/announcement,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Top dismissible announcement banner
+BoardUI,https://www.boardui.com/components/area-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Interactive vector area chart card
+BoardUI,https://www.boardui.com/components/auth-card,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/settings.rs,pending,Local profile creation & password lock card
+BoardUI,https://www.boardui.com/components/avatar,public-listing,in-scope,workflow-source,src/ui/onboarding.rs src/ui/library_view.rs,pending,Circular photo or accent monogram avatar with hairline ring
+BoardUI,https://www.boardui.com/components/bar-list-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Horizontal ranked bar list card
+BoardUI,https://www.boardui.com/components/breadcrumb,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Navigate real nested folders
+BoardUI,https://www.boardui.com/components/button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Unified semantic button with tactile press and focus ring
+BoardUI,https://www.boardui.com/components/button-group,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Shared segmented theme selection
+BoardUI,https://www.boardui.com/components/calendar,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Month calendar grid with keyboard traversal
+BoardUI,https://www.boardui.com/components/carousel,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Horizontal carousel reel with previous/next controls
+BoardUI,https://www.boardui.com/components/chat-starter,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/checkbox,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Accessible 4 px checkbox with keyboard Space and focus ring
+BoardUI,https://www.boardui.com/components/chip,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/widgets.rs,pending,Compact interactive filter and tag chip
+BoardUI,https://www.boardui.com/components/close-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/advanced_modals.rs,pending,Tactile 28x28 vector close button
+BoardUI,https://www.boardui.com/components/color,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/settings.rs,pending,Color swatch selector and custom RGB picker
+BoardUI,https://www.boardui.com/components/color-picker,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/settings.rs,pending,Accent and ink color swatch picker
+BoardUI,https://www.boardui.com/components/combo-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Bar + overlaid trend combo chart card
+BoardUI,https://www.boardui.com/components/combobox,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/text_editor.rs,pending,Filterable select combobox
+BoardUI,https://www.boardui.com/components/command-palette,public-listing,in-scope,workflow-source,src/ui/command_palette.rs,pending,Native command palette
+BoardUI,https://www.boardui.com/components/composer,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/composer-attachments,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/composer-loader,public-listing,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/composer-panel,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/context-menu,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/library_view.rs,pending,Spring-animated context menu popover
+BoardUI,https://www.boardui.com/components/contributions-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,8-week review activity heatmap card
+BoardUI,https://www.boardui.com/components/counter,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Increment/decrement counter field
+BoardUI,https://www.boardui.com/components/data-grid,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/database_clipboard.rs,pending,"Frozen column, keyboard editing, range selection, typed TSV clipboard, and virtualization"
+BoardUI,https://www.boardui.com/components/data-table,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/database_clipboard.rs,pending,"Sortable, filterable, virtualized data table"
+BoardUI,https://www.boardui.com/components/date-calendar,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Month grid and calendar keyboard movement
+BoardUI,https://www.boardui.com/components/date-picker,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,"Month navigation, ISO typing, selected date and keyboard movement"
+BoardUI,https://www.boardui.com/components/divider,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/database.rs,pending,Single and labeled 1 px hairline divider
+BoardUI,https://www.boardui.com/components/drawer,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/help_faqs.rs,pending,Slide-over help and inspector drawer
+BoardUI,https://www.boardui.com/components/dropdown,public-listing,in-scope,workflow-source,src/ui/toolbar_view.rs src/ui/text_editor.rs,pending,Anchored popover dropdown menu
+BoardUI,https://www.boardui.com/components/earnings-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Area & bar trend analytics card
+BoardUI,https://www.boardui.com/components/file-upload,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Native drag-and-drop and file picker
+BoardUI,https://www.boardui.com/components/finance-dashboard,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native multi-chart KPI dashboard
+BoardUI,https://www.boardui.com/components/funnel-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Active recall mastery funnel chart
+BoardUI,https://www.boardui.com/components/heatmap-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Daily review intensity heatmap card
+BoardUI,https://www.boardui.com/components/home-dashboard,pro-listed,in-scope,workflow-source,src/ui/knowledge.rs src/ui/study_view.rs,pending,"Unified Library, Knowledge & Study dashboard"
+BoardUI,https://www.boardui.com/components/hr-management,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/nsm/mod.rs,pending,Relational people/records Data Grid
+BoardUI,https://www.boardui.com/components/icon-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,Square icon-only action button
+BoardUI,https://www.boardui.com/components/input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Validated single-line text field
+BoardUI,https://www.boardui.com/components/input-otp,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Segmented OTP / PIN code input
+BoardUI,https://www.boardui.com/components/line-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Multi-series vector line chart card
+BoardUI,https://www.boardui.com/components/link-button,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Inline ghost link button
+BoardUI,https://www.boardui.com/components/marketing-dashboard,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Native multi-chart KPI dashboard
+BoardUI,https://www.boardui.com/components/medical-profile,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/nsm/charts.rs,pending,Structured profile & metric cards
+BoardUI,https://www.boardui.com/components/meter,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Threshold-colored storage and usage meter
+BoardUI,https://www.boardui.com/components/modal,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/advanced_modals.rs,pending,Centered modal sheet surface with Escape dismiss
+BoardUI,https://www.boardui.com/components/most-active-days-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Daily study activity heatmap card
+BoardUI,https://www.boardui.com/components/multi-agent-chat,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule
+BoardUI,https://www.boardui.com/components/notification,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs src/ui/nsm/mod.rs,pending,Toast notification card with actions
+BoardUI,https://www.boardui.com/components/notification-center,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/sileo_toast.rs,pending,Grouped notification feed
+BoardUI,https://www.boardui.com/components/number-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Stepped numeric field with keyboard Up/Down
+BoardUI,https://www.boardui.com/components/orders-chart-card,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Bar & combo volume chart card
+BoardUI,https://www.boardui.com/components/pagination,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/toolbar_view.rs,pending,Paginate notebook pages
+BoardUI,https://www.boardui.com/components/popover,public-listing,in-scope,workflow-source,src/ui/surfaces.rs src/ui/text_editor.rs,pending,Viewport-clamped popover surface
+BoardUI,https://www.boardui.com/components/progress,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_tasks.rs,pending,Liquid and multi-segment progress indicator
+BoardUI,https://www.boardui.com/components/project-board,pro-listed,in-scope,workflow-source,src/ui/database.rs src/ui/knowledge3.rs,pending,Kanban and multi-space project tile board
+BoardUI,https://www.boardui.com/components/questionnaire,pro-listed,in-scope,workflow-source,src/ui/study_view.rs src/ui/nsm/mod.rs,pending,Interactive exam quiz & radio forms
+BoardUI,https://www.boardui.com/components/radar-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Multi-axis subject mastery radar chart
+BoardUI,https://www.boardui.com/components/radial-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Radial donut breakdown chart
+BoardUI,https://www.boardui.com/components/radio,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Mutually-exclusive radio option control
+BoardUI,https://www.boardui.com/components/revenue-chart-card,public-listing,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Multi-series trend chart card
+BoardUI,https://www.boardui.com/components/sankey-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/look_page.rs,pending,Sankey knowledge flow diagram
+BoardUI,https://www.boardui.com/components/scatter-chart-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,FSRS difficulty vs stability scatter plot
+BoardUI,https://www.boardui.com/components/search-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/library_view.rs,pending,Inline search field with Ctrl+K shortcut
+BoardUI,https://www.boardui.com/components/segmented-control,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/settings.rs,pending,Spring-sliding fused segmented control
+BoardUI,https://www.boardui.com/components/select,public-listing,in-scope,workflow-source,src/ui/text_editor.rs src/ui/library_view.rs,pending,Styled dropdown select menu
+BoardUI,https://www.boardui.com/components/settings-modal,public-listing,in-scope,workflow-source,src/ui/settings.rs,pending,Two-pane settings with narrow layout
+BoardUI,https://www.boardui.com/components/sidebar,public-listing,in-scope,workflow-source,src/ui/library_view.rs src/ui/settings.rs,pending,Library and Settings navigation rails
+BoardUI,https://www.boardui.com/components/skeleton,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Reduced-motion-safe shimmer skeleton loader
+BoardUI,https://www.boardui.com/components/sleep-score-card,pro-listed,in-scope,workflow-source,src/ui/nsm/charts.rs src/ui/study_view.rs,pending,Radial score and trend summary card
+BoardUI,https://www.boardui.com/components/slider,public-listing,in-scope,workflow-source,src/ui/glass_controls.rs src/ui/widgets.rs,pending,Shared refractive Liquid Slider with keyboard arrows
+BoardUI,https://www.boardui.com/components/social-button,public-listing,in-scope,workflow-source,src/ui/cloud_page.rs src/ui/nsm/mod.rs,pending,Desktop cloud mirror connect button (offline-first)
+BoardUI,https://www.boardui.com/components/spinner,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Vector arc loading spinner
+BoardUI,https://www.boardui.com/components/stage-bars-card,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Multi-segment mastery stage bar
+BoardUI,https://www.boardui.com/components/stat-cards,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/study_view.rs,pending,Study statistics
+BoardUI,https://www.boardui.com/components/steps-card,pro-listed,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/time_machine.rs,pending,Linear milestone steps card
+BoardUI,https://www.boardui.com/components/switch,public-listing,in-scope,workflow-source,src/ui/widgets.rs src/ui/settings.rs,pending,Shared Liquid Switch for immediate settings
+BoardUI,https://www.boardui.com/components/table,public-listing,in-scope,workflow-source,src/ui/database.rs src/ui/database_clipboard.rs,pending,Virtualized Knowledge Data Grid
+BoardUI,https://www.boardui.com/components/tabs,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/kokonut.rs,pending,Spring-sliding pill tabs with swipe and keyboard arrows
+BoardUI,https://www.boardui.com/components/tag-group,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Removable tag chip group
+BoardUI,https://www.boardui.com/components/task-list,pro-listed,in-scope,workflow-source,src/ui/knowledge_tasks.rs src/ui/nsm/mod.rs,pending,Interactive Tasks Hub with completion ring and status rows
+BoardUI,https://www.boardui.com/components/textarea,public-listing,in-scope,workflow-source,src/ui/drafts_capture.rs src/ui/text_editor.rs,pending,Multiline rich/plain text editor surface
+BoardUI,https://www.boardui.com/components/time-field,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Structured hour/minute time picker
+BoardUI,https://www.boardui.com/components/toast,public-listing,in-scope,workflow-source,src/ui/sileo_toast.rs,pending,Native Sileo feedback
+BoardUI,https://www.boardui.com/components/token-input,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/look_page.rs,pending,Tag chip token editor
+BoardUI,https://www.boardui.com/components/tooltip,public-listing,in-scope,workflow-source,src/ui/motion_components.rs src/ui/widgets.rs,pending,Delayed hover tooltip
+BoardUI,https://www.boardui.com/components/tree-view,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/knowledge_vault.rs,pending,Nested collapsible folder/note tree
+BoardUI,https://www.boardui.com/components/typography,public-listing,in-scope,workflow-source,src/ui/nsm/mod.rs src/ui/theme.rs,pending,5-step TypeRole NoteSysSans and JetBrainsMono scale
+BoardUI,https://www.boardui.com/components/web-search,pro-listed,outside-zero-ai,excluded,,n/a,Excluded by NoteSys zero-AI rule

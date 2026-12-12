@@ -1,0 +1,8 @@
+[package]
+name = "notesys-text"
+version = "3.7.0-rc.15"
+edition = "2024"
+rust-version = "1.88"
+description = "GUI-independent Unicode/grapheme-aware incremental rich-text engine for NoteSys"
+
+[dependencies]

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>apex-ocr Interactive Overlay</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; display: grid; grid-template-columns: 1fr 420px; height: 100vh; }
+  .canvas { overflow: auto; padding: 16px; display: flex; justify-content: center; align-items: flex-start; }
+  .stack { position: relative; display: inline-block; max-width: 100%; }
+  .stack img { display: block; max-width: 100%; height: auto; border-radius: 6px; }
+  .stack svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .ocr-box { cursor: pointer; transition: fill-opacity 120ms; }
+  .ocr-box:hover { stroke-width: 3; fill-opacity: 0.45; }
+  aside { border-left: 1px solid #1e293b; padding: 16px; overflow: auto; background: #111827; }
+  pre { white-space: pre-wrap; background: #0b1220; padding: 12px; border-radius: 6px; font-size: 13px; border: 1px solid #1e293b; }
+  .toast { position: fixed; bottom: 16px; left: 16px; background: #10b981; color: #06281e; padding: 8px 14px; border-radius: 6px; font-weight: 600; display: none; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="stack">
+    <img src="tests\fixtures\note_screenshot.png" alt="OCR source" />
+    <svg viewBox="0 0 920 680" preserveAspectRatio="none"><rect class="ocr-box" data-idx="0" data-text="Weekly Architecture Notes" data-conf="99.95" x="56.8" y="42.8" width="540.6" height="38.8" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] Weekly Architecture Notes</title></rect>
+<rect class="ocr-box" data-idx="1" data-text="- Combine deterministic layout cleanup with fast ONNX text detection" data-conf="98.56" x="53.9" y="115.7" width="657.6" height="28.6" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[99%] - Combine deterministic layout cleanup with fast ONNX text detection</title></rect>
+<rect class="ocr-box" data-idx="2" data-text="- Keep memory near zero when idle in note taking apps" data-conf="98.08" x="52.9" y="153.2" width="523.7" height="28.6" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[98%] - Keep memory near zero when idle in note taking apps</title></rect>
+<rect class="ocr-box" data-idx="3" data-text="- Escalate only math formulas and low confidence crops" data-conf="99.05" x="52.7" y="189.4" width="528.1" height="26.0" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[99%] - Escalate only math formulas and low confidence crops</title></rect>
+<rect class="ocr-box" data-idx="4" data-text="Engine" data-conf="99.99" x="64.9" y="271.6" width="76.4" height="30.5" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] Engine</title></rect>
+<rect class="ocr-box" data-idx="5" data-text="Footprint" data-conf="100.00" x="285.1" y="271.8" width="99.9" height="29.1" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] Footprint</title></rect>
+<rect class="ocr-box" data-idx="6" data-text="Strength" data-conf="100.00" x="506.3" y="271.9" width="91.8" height="28.9" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] Strength</title></rect>
+<rect class="ocr-box" data-idx="7" data-text="Tesseract" data-conf="97.26" x="65.6" y="327.0" width="101.7" height="26.9" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[97%] Tesseract</title></rect>
+<rect class="ocr-box" data-idx="8" data-text="CPU Small" data-conf="99.75" x="286.3" y="327.6" width="105.5" height="24.7" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] CPU Small</title></rect>
+<rect class="ocr-box" data-idx="9" data-text="Deskew and Layout" data-conf="99.88" x="506.3" y="326.6" width="190.9" height="27.9" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] Deskew and Layout</title></rect>
+<rect class="ocr-box" data-idx="10" data-text="apex-ocr" data-conf="99.99" x="65.4" y="384.5" width="88.3" height="24.4" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[100%] apex-ocr</title></rect>
+<rect class="ocr-box" data-idx="11" data-text="Rust Hybrid" data-conf="97.40" x="285.6" y="380.6" width="113.9" height="27.2" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[97%] Rust Hybrid</title></rect>
+<rect class="ocr-box" data-idx="12" data-text="Fast Markdown Export" data-conf="98.96" x="505.3" y="380.1" width="214.8" height="28.0" stroke="#10b981" fill="#10b98122" stroke-width="2" rx="3"><title>[99%] Fast Markdown Export</title></rect>
+</svg>
+  </div>
+</div>
+<aside>
+  <h3>apex-ocr Markdown</h3>
+  <p style="font-size:12px;color:#94a3b8;">Click any bounding box on the image to copy its text. Green &ge;90%, Amber &ge;78%, Red &lt;78%.</p>
+  <pre id="md">### Weekly Architecture Notes
+
+- Combine deterministic layout cleanup with fast ONNX text detection
+- Keep memory near zero when idle in note taking apps
+- Escalate only math formulas and low confidence crops
+
+| Engine    | Footprint   | Strength             |
+| --------- | ----------- | -------------------- |
+| Tesseract | CPU Small   | Deskew and Layout    |
+| apex-ocr  | Rust Hybrid | Fast Markdown Export |</pre>
+</aside>
+<div class="toast" id="toast">Copied!</div>
+<script>
+  const toast = document.getElementById('toast');
+  document.querySelectorAll('.ocr-box').forEach(el => {
+    el.addEventListener('click', async () => {
+      const txt = el.dataset.text || '';
+      try { await navigator.clipboard.writeText(txt); } catch (_) {}
+      toast.textContent = `Copied (${el.dataset.conf}%): ${txt.slice(0, 48)}`;
+      toast.style.display = 'block';
+      clearTimeout(window.__t);
+      window.__t = setTimeout(() => toast.style.display = 'none', 1800);
+    });
+  });
+</script>
+</body>
+</html>
